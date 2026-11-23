@@ -1,5 +1,5 @@
 ---
-title: "Yeti"
+title: "YETI"
 url: /san-jose/yeti/
 shop: outdoor
 ---

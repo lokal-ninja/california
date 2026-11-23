@@ -1,5 +1,5 @@
 ---
-title: "Chef'Store"
+title: "CHEF'STORE"
 url: /san-francisco/chefstore/
-shop: supermarket
+shop: wholesale
 ---
