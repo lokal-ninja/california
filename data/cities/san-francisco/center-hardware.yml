@@ -1,11 +1,11 @@
-id: 274324995
+id: 1590316777
 type: node
-latitude: 37.75151
-longitude: -122.38698
+latitude: 37.75092
+longitude: -122.38729
 postcode: 94107-3505
 city: San Francisco
 street: 3rd Street
-housenumber: 3003;3095
+housenumber: "3003"
 phone: +1 415-861-1800
 opening_hours: Mo-Sa 07:00-18:00; Sa-Su 10:00-18:00
-website: ""
+website: https://www.centerhardware.com/

@@ -7,5 +7,6 @@ city: Arcata
 street: H Street
 housenumber: "893"
 phone: +1-707-822-1566
-opening_hours: Mo-Sa 10:30-18:00; Su 12:00-17:00
+opening_hours: Mo,Tu,Th 11:00-16:00; We,Fr 11:00-18:00; Sa 10:30-16:00; Su 00:00-16:00;
+    PH off
 website: ""

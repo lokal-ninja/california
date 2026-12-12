@@ -7,5 +7,5 @@ city: Long Beach
 street: East 2nd Street
 housenumber: "4716"
 phone: ""
-opening_hours: Mo-Fr 06:00-21:00
+opening_hours: Mo-Th 06:00-16:00; Fr 06:00-20:00; Sa-Su 07:00-20:00
 website: http://www.colossusbread.com/

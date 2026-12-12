@@ -1,5 +1,5 @@
 ---
 title: "Purple Lotus"
 url: /san-jose/purple-lotus/
-shop: chemist
+shop: cannabis
 ---

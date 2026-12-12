@@ -1,6 +1,6 @@
 ---
 title: Prunedale
 url: /prunedale/
-latitude: 36.801
-longitude: -121.664
+latitude: 36.773
+longitude: -121.669
 ---

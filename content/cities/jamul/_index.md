@@ -1,6 +1,6 @@
 ---
 title: Jamul
 url: /jamul/
-latitude: 32.718
-longitude: -116.876
+latitude: 32.713
+longitude: -116.871
 ---
