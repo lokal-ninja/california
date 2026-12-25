@@ -1,5 +1,5 @@
 ---
-title: "MoMart Delux Cleaners"
+title: "Momart Delux Cleaners"
 url: /tustin/momart-delux-cleaners/
 shop: laundry
 ---
